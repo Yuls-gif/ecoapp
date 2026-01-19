@@ -1,0 +1,95 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #dfffe0; /* verde clarito de fondo */
+  color: #123b1a;
+}
+
+/* Barra superior */
+.topbar {
+  background: #caffb3; /* verde claro header */
+  padding: 18px 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand h1 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.brand-sub {
+  font-size: 18px;
+}
+
+/* Contenedor */
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 40px 18px;
+}
+
+.title {
+  font-size: 42px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+/* Tarjetas */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.card {
+  background: #b8ff9b; /* verde tarjeta */
+  width: 240px;
+  padding: 22px 18px;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+/* Botón */
+.btn {
+  margin-top: 32px;
+  width: 340px;
+  max-width: 90%;
+  padding: 18px 20px;
+  background: #2ee650; /* verde botón */
+  color: #0e2f15;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(0.95);
+}
